@@ -772,3 +772,13 @@ MonoBehaviour:
       actualizarla ahora?"
     FR: 
     JA: 
+  - Name: CREDITS_LICENSES
+    EN: 
+    ES: Licencias
+    FR: 
+    JA: 
+  - Name: CREDITSANDLICENSES
+    EN: 
+    ES: "Cr\xE9ditos/Licencias"
+    FR: 
+    JA: 

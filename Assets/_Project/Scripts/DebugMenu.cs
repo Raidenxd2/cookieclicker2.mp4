@@ -1,8 +1,8 @@
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
 using UnityEngine;
 using TMPro;
 using BreakInfinity;
 using SerialPackage.Runtime;
+using System;
 
 public class DebugMenu : MonoBehaviour
 {
@@ -16,7 +16,10 @@ public class DebugMenu : MonoBehaviour
     // Start is called before the first frame update
     private void Start()
     {
-        DEBUGButton.SetActive(true);
+        if (Environment.CommandLine.Contains("-debug") || Application.isEditor)
+        {
+            DEBUGButton.SetActive(true);
+        }
 
         if (!GameObject.Find("DebugRoot(Clone)"))
         {
@@ -42,4 +45,3 @@ public class DebugMenu : MonoBehaviour
         CookiesInput.text = "" + game.Cookies;
     }
 }
-#endif

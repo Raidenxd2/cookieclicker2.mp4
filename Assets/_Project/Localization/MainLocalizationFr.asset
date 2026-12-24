@@ -761,3 +761,13 @@ MonoBehaviour:
     FR: "Une actualisation est n\xE9cessaire pour modifier cette option. Souhaitez-vous
       actualiser la page maintenant ?"
     JA: 
+  - Name: CREDITS_LICENSES
+    EN: 
+    ES: 
+    FR: Licences
+    JA: 
+  - Name: CREDITSANDLICENSES
+    EN: 
+    ES: 
+    FR: "Cr\xE9dits/Licences"
+    JA: 

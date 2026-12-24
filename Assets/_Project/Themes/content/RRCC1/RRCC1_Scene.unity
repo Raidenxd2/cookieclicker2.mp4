@@ -4247,8 +4247,12 @@ MonoBehaviour:
   Drill: {fileID: 1967563996}
   ResearchFactory: {fileID: 384167442}
   ThemeParticles: {fileID: 1557077699}
-  ResearchFactoryLightmapABName: themes-foresttheme-researchfactorylightmap
-  ResearchFactoryLightmapAssetName: ForestTheme_WithResearchFactory
+  ResearchFactoryLightmapRef:
+    m_AssetGUID: b9d1279c31d10f54391c99489b0034a0
+    m_SubObjectName: 
+    m_SubObjectType: 
+    m_SubObjectGUID: 
+    m_EditorAssetChanged: 0
 --- !u!4 &1885377573
 Transform:
   m_ObjectHideFlags: 0

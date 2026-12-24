@@ -44,7 +44,6 @@ public class Game : MonoBehaviour
     public GameObject Drill_Partical;
     public GameObject NECDialog;
     public GameObject SDIE;
-    public GameObject NoNetworkScreen;
     [SerializeField] private GameObject GlobalDark;
     [SerializeField] private Toggle VREnableCustomMirrorCameraToggle;
 

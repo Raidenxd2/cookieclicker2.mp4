@@ -67,17 +67,7 @@ public class CC2Build : IPreprocessBuildWithReport, IPostprocessBuildWithReport
         {
             string dir = Path.GetDirectoryName(report.summary.outputPath);
             
-            Debug.Log("Removing xrsdk-pre-init-library from " + dir + "/Contents/Resources/Data/boot.config");
-                
-            var oldLines = File.ReadAllLines(dir + "/Contents/Resources/Data/boot.config");
-            var newLines = oldLines.Where(line => !line.Contains("xrsdk-pre-init-library"));
-                
-            File.WriteAllLines(dir + "/Contents/Resources/Data/boot.config", newLines);
-
-            if (Directory.Exists(dir + "/Contents/Resources/Data/StreamingAssets/aa/AddressablesLink"))
-            {
-                Directory.Delete(dir + "/Contents/Resources/Data/StreamingAssets/aa/AddressablesLink", true);
-            }
+            Debug.LogWarning("Not removing xrsdk-pre-init-library from " + dir + "/Contents/Resources/Data/boot.config");
         }
         
         // if (report.summary.platform is BuildTarget.StandaloneOSX)

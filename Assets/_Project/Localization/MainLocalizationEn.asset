@@ -834,3 +834,13 @@ MonoBehaviour:
     ES: 
     FR: 
     JA: 
+  - Name: CREDITS_LICENSES
+    EN: Licenses
+    ES: 
+    FR: 
+    JA: 
+  - Name: CREDITSANDLICENSES
+    EN: Credits/Licenses
+    ES: 
+    FR: 
+    JA: 

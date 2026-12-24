@@ -82,3 +82,4 @@ UIElementsSchema/
 Assets/AssetBundleBuild/
 Assets/StreamingAssets/Bundles
 Assets/StreamingAssets/Bundles.meta
+*.slnx
